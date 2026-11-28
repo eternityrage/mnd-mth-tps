@@ -4168,5 +4168,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-11-28T22:32:13.397737+00:00Z",
+    "page_id": "1309712825557751",
+    "page_name": "MindMath Taps",
+    "video_file": "reel_mindmath_rubiks_slice_turn_smiling_face_closed_book_20261128_223209.mp4",
+    "family_id": 46,
+    "family_name": "Geometric Block Drops",
+    "mode": "rubiks_slice_turn",
+    "hero": "smiling_face",
+    "item": "closed_book",
+    "title": "MindMath Reflex: Pause On The Exact Number! \ud83d\udd22",
+    "pinned_comment": "\ud83d\udca1 QUICK MATH: Pause the reel at the perfect alignment! Drop your screenshot to prove your math IQ! \ud83c\udfc6",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
