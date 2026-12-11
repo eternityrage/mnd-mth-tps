@@ -5212,5 +5212,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-11T18:28:59.640087+00:00Z",
+    "page_id": "1309712825557751",
+    "page_name": "MindMath Taps",
+    "video_file": "reel_mindmath_atom_electrons_star_struck_japanese_no_vacancy_button_20261211_182854.mp4",
+    "family_id": 28,
+    "family_name": "Atomic Electron Shells",
+    "mode": "atom_electrons",
+    "hero": "star_struck",
+    "item": "japanese_no_vacancy_button",
+    "title": "Mental Math Rush: Align The Right Equation! \ud83d\udca1",
+    "pinned_comment": "\ud83d\udca1 QUICK MATH: Pause the reel at the perfect alignment! Drop your screenshot to prove your math IQ! \ud83c\udfc6",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
