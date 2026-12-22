@@ -6256,5 +6256,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-22T21:54:20.379770+00:00Z",
+    "page_id": "1309712825557751",
+    "page_name": "MindMath Taps",
+    "video_file": "reel_mindmath_conveyor_belt_rush_magic_wand_label_20261222_215417.mp4",
+    "family_id": 29,
+    "family_name": "Interlocking Gear Trains",
+    "mode": "conveyor_belt_rush",
+    "hero": "magic_wand",
+    "item": "label",
+    "title": "Probability & Speed: Hit The Winning Number! \ud83c\udfc6",
+    "pinned_comment": "\ud83d\udca1 QUICK MATH: Pause the reel at the perfect alignment! Drop your screenshot to prove your math IQ! \ud83c\udfc6",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
